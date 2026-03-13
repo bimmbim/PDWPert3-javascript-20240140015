@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum JS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "JetBrains Mono", monospace;
+        background: #0d0d0d;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ccc;
+      }
+
+      .card {
+        width: 400px;
+        background: #141414;
+        border: 1px solid #2a2a2a;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .bar {
+        background: #1c1c1c;
+        border-bottom: 1px solid #2a2a2a;
+        padding: 10px 14px;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .dot {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+      }
+      .r {
+        background: #ff5f57;
+      }
+      .y {
+        background: #febc2e;
+      }
+      .g {
+        background: #28c840;
+      }
+      .bar-title {
+        font-size: 11px;
+        color: #555;
+        margin-left: 6px;
+      }
+
+      .body {
+        padding: 28px 26px;
+      }
+
+      h2 {
+        font-size: 18px;
+        color: #f0f0f0;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      .tanggal-box {
+        background: #0d0d0d;
+        border: 1px solid #2a2a2a;
+        border-left: 3px solid #3fb950;
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-bottom: 16px;
+      }
+      .tanggal-label {
+        font-size: 10px;
+        color: #555;
+        margin-bottom: 4px;
+      }
+      #tanggal {
+        font-size: 12px;
+        color: #79c0ff;
+      }
+
+      button {
+        width: 100%;
+        margin-top: 6px;
+        padding: 10px;
+        background: #238636;
+        color: #fff;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        font-weight: 700;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #2ea043;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="bar">
+        <div class="dot r"></div>
+        <div class="dot y"></div>
+        <div class="dot g"></div>
+        <span class="bar-title">praktikum pertemuan 3 - Bima Baraja (015)</span>
+      </div>
+
+      <div class="body">
+        <h2>Welcome Mpruy</h2>
+
+        <div class="tanggal-box">
+          <div class="tanggal-label">// tanggal sekarang</div>
+          <div id="tanggal"></div>
+        </div>
+
+        <button onclick="tampil()">magic</button>
+      </div>
+    </div>
+
+    <script>
+      alert("Selamat datang!");
+    </script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
